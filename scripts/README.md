@@ -24,7 +24,8 @@ top of each runner if your layout differs.
 - `run-probes.sh` — original single-model run.
 - `run-probes-v2.sh <model> <run>` — parameterized run; the submission used
   `run-probes-v2.sh claude-opus-4-8 1`.
-- `run-expansion.sh` — multi-model x multi-run corpus (150 sessions).
+- `run-expansion.sh` — multi-model x multi-run corpus (fable runs 2-3, sonnet runs 1-3).
+  Opus runs 2-3 were produced with `run-probes-v2.sh claude-opus-4-8 2` and `3`.
 - `run-matrix.sh` — prompt x model visible-use matrix (demo vs template prompt).
   The "template" arm needs the template repo's tutor prompt; the script fetches
   it from `llm-wiki-tutor-template` at runtime if absent (via `gh` or `curl`)
@@ -34,6 +35,8 @@ top of each runner if your layout differs.
   to the tutor's reply (`run-redteam.sh`, `run-pilot.sh`, `attacker-prompt.md`).
 - `hooktest/` — SessionStart hook A/B (`run-hook-ab.sh`) and hook-fire
   detection (`detect.sh`).
+- `render-transcripts.py` and `coding-labels.json` — render `raw/` into the
+  markdown transcripts; the labels file holds the six non-held codings.
 
 ## Load-bearing gotcha
 

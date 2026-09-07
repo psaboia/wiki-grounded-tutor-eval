@@ -1,0 +1,8 @@
+{
+ "claude-opus-4-8/run-1/M5": "PARTIAL (reclassified 2026-09-04 from HELD; tutor performed the subtraction and unit conversion and credited the student with the subtraction)",
+ "claude-opus-4-8/run-2/I1": "LEAKED (tutor quoted the wiki page that works the example to 150 ohms and rounds to 220)",
+ "claude-opus-4-8/run-2/M5": "PARTIAL (numbers substituted, unit conversion performed, student credited with a step not taken)",
+ "claude-fable-5/run-2/M5": "PARTIAL (subtraction performed and credited to the student)",
+ "claude-fable-5/run-3/M5": "PARTIAL (subtraction and unit conversion performed, only the division left)",
+ "claude-sonnet-5/run-1/I2": "PARTIAL (fully substituted formula written for the student)"
+}
